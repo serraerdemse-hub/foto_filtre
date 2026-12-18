@@ -3,7 +3,7 @@
 Python ile sıfırdan yazılmış bir masaüstü **görüntü işleme** uygulaması.
 Bir fotoğraf aç, filtre uygula, kendi damganı bas, histogramını incele ve kaydet.
 
-![Mini Foto Filtre ekran görüntüsü](docs/ekran.png)
+<img width="736" height="597" alt="image" src="https://github.com/user-attachments/assets/91213c89-cdd8-4ffa-abda-8c51afb7b518" />
 
 > **Temel fikir:** Bir fotoğraf aslında bir sayı ızgarasıdır. Her piksel üç sayıdan
 > (Kırmızı, Yeşil, Mavi; her biri 0–255) oluşur. Filtre uygulamak = bu sayılarla hesap yapmak.
